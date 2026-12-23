@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#05050a" />
+    <title>Hordebreak V.1</title>
+    <meta name="claude:search" content="Hordebreak is a 3D co-op dungeon crawler that runs in the browser, on a phone or a computer. You build a hero, take a role as tank, healer or damage dealer, and fight through hordes of skeletons beside three AI companions, looting gear in five qualities. Low-poly fantasy art seen from an angled top-down camera, with touch and keyboard controls. An action RPG and horde game in the arcade dungeon crawler tradition." />
+    <script>
+      // V.1 keeps its own characters. The first time, it takes a copy of those already in this browser.
+      try {
+        const own = 'hordebreak.v1.save.v7', now = localStorage.getItem('hordebreak.save.v7');
+        if (now && !localStorage.getItem(own)) localStorage.setItem(own, now);
+      } catch {}
+    </script>
+    <script type="module" crossorigin src="./app/index-BDFvqD8k.js"></script>
+    <link rel="stylesheet" crossorigin href="./app/index-DCkKGLZC.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+    <div id="ui"></div>
+  </body>
+</html>
