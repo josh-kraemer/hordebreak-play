@@ -1,3 +1,3 @@
 3D models and animations: KayKit by Kay Lousberg (www.kaylousberg.com), released under CC0 1.0.
-Packs used: Adventurers, Skeletons, Dungeon Remastered.
-Files in this folder were converted and trimmed by tools/build-assets.mjs.
+Packs used: Adventurers, Skeletons, Dungeon Remastered, Medieval Hexagon, Halloween Bits.
+Files in this folder were converted and trimmed by tools/build-assets.mjs and tools/build-scenery.mjs.
